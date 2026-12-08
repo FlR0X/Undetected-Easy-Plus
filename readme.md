@@ -6,14 +6,12 @@ UDE gives developers a way around **ban waves** and **before anti-cheats can col
 
 <details>
   <summary>Table of Contents</summary>
-  <ol>
     <li><a href="#how-does-ude-work">How does UDE work?</a></li>
     <li><a href="#why-use-ude">Why use UDE?</a></li>
     <li><a href="#what-does-ude-detect">What does UDE detect?</a></li>
     <li><a href="#tutorial">Tutorial</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#conclusion">Conclusion</a></li>
-  </ol>
 </details>
 
 # How does UDE work?
