@@ -31,7 +31,7 @@ This makes it **easier to fix detection sources** before testing against a real 
 
 ## What does UDE+ detect?
 
-UDE+ includes 13 scan categories based on common anti-cheat integrity routines. <br />
+UDE+ includes multiple scan categories based on common anti-cheat integrity routines. <br />
 It scans **kernel memory, execution flow, loaded modules, objects, devices, process/thread states, PatchGuard context, the vulnerable driver blocklist, and hypervisor visibility**. <br />
 Each scan category contains multiple integrity checks. <br />
 
@@ -60,7 +60,7 @@ If a driver patches another module, redirects a function table, changes page per
 <details>
 <summary><b>Execution Integrity</b></summary>
 
-Execution integrity checks where kernel execution is coming from and if the code executing is suspicious. <br />
+Execution integrity checks where kernel execution is coming from and whether the executing code is suspicious. <br />
 
 ### What It Detects
 
@@ -104,7 +104,7 @@ Memory integrity scans kernel virtual memory and page tables for suspicious mapp
 
 Many unsigned or hidden drivers **don't have proper backing** that **anti-cheats exploit**. <br />
 Anti-cheats can detect these regions by looking for **PE signatures and bad executable memory**. <br />
-These are all usually because of a **bad mapper** like **KDMapper, GDrv-loader, etc.**. <br />
+These are all usually because of a **bad mapper** like **KDMapper, GDrv-loader, etc.** <br />
 
 </details>
 
@@ -292,14 +292,14 @@ The check finds that suffix, validates the non-exported routine pointers against
 ### Why It Matters
 
 Disabling or patching PatchGuard leaves the context missing or corrupt. <br />
-That is a strong sign of a modified kernel and many anti-cheats check it before trusting the machine. <br />
+That is a strong sign of a modified kernel, and many anti-cheats check it before trusting the machine. <br />
 
 </details>
 
 ## Tutorial
 
 This tutorial shows **how to scan your kernel driver** using UDE+. <br />
-The **recommended way** to scan your project is by **scanning before mapping your driver** to compare detections. <br />
+The **recommended way** to scan your project is to **scan before mapping your driver**, then scan again after mapping to compare detections. <br />
 
 1. Open `ude.sln` in **Visual Studio 2022 or 2026**. <br />
    Make sure you have the **Windows Driver Kit (WDK)** installed before building the driver. <br />
