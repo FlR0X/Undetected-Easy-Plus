@@ -4,15 +4,12 @@ UDE was built around reverse-engineered routines primarily from **EasyAntiCheat,
 UDE gives developers a way around **ban waves** and **before anti-cheats can collect any other signatures**. <br />
 **ORIGINAL CREDITS -> LeProxy / MicrosoftMacroAssembler / MicrosoftARMAssembler**. <br />
 
-<details>
-  <summary>Table of Contents</summary>
-    <li><a href="#how-does-ude-work">How does UDE work?</a></li>
-    <li><a href="#why-use-ude">Why use UDE?</a></li>
-    <li><a href="#what-does-ude-detect">What does UDE detect?</a></li>
-    <li><a href="#tutorial">Tutorial</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#conclusion">Conclusion</a></li>
-</details>
+# Undetected-Easy+
+<li><a href="#how-does-ude-work">How does UDE work?</a></li>
+<li><a href="#why-use-ude">Why use UDE?</a></li>
+<li><a href="#what-does-ude-detect">What does UDE detect?</a></li>
+<li><a href="#tutorial">Tutorial</a></li>
+<li><a href="#changelog">Changelog</a></li>
 
 # How does UDE work?
 
@@ -254,4 +251,4 @@ The **recommended way** to scan your project is by **scanning before mapping you
 ## Changelog
 - Added Vulernable Driver Blocklist Check
 - Added PatchGuard Context Check
-- Added Hypervisor Detections (Thx VMAWARE)
+- Added Hypervisor Detections (Thx (VMAware)[https://github.com/NotRequiem/VMAware])
